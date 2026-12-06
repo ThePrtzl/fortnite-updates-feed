@@ -548,5 +548,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-10-11T12:00:00.000Z",
   "firstSeen": "2026-12-06T06:05:29.346Z"
+ },
+ "motd-f8efaee6507070ef0778f325b8ebd0a5": {
+  "id": "motd-f8efaee6507070ef0778f325b8ebd0a5",
+  "title": "The Hammer Is Down",
+  "desc": "Wield the power of Thor! Mjolnir is unlocked and waiting on the Continent. Track it down to bring the thunder.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/7b068a8e904d44a0a0a51be0858fe82f.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-06T15:39:04.788Z",
+  "firstSeen": "2026-12-06T15:39:04.788Z"
+ },
+ "motd-126c0c3e513c4b4738bebd8005dd0678": {
+  "id": "motd-126c0c3e513c4b4738bebd8005dd0678",
+  "title": "See Victory Up Close",
+  "desc": "Chase Victory from a fresh perspective! Battle Royale First-Person is a limited-time Zero Build mode, played entirely from behind the sights. Slide into cover, climb ledges, and go Infinite in a whole new way.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/7fa4083741c84b61a2cf227d2044cb95.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-06T15:39:04.788Z",
+  "firstSeen": "2026-12-06T15:39:04.788Z"
  }
 }
