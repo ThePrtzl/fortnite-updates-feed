@@ -4,6 +4,7 @@
 //   2. fortnite.gg/news                     (archive of Epic's in-game news messages, with dates)
 //   3. fortnite-api.com/v2/news/br          (backup for #2 if it can't be reached)
 //   4. Epic's game content service      (in-game news + server/hotfix notices)
+//   5. fortnite.gg/weapons/changes       (every update & hotfix: vaults, unvaults, buffs, nerfs)
 // Shop, cosmetic, collab and promo posts are filtered out.
 // Every kept post is remembered in data/seen.json (with the date it was first seen),
 // so the feed keeps its history even when a source only shows what's live right now.
@@ -139,6 +140,87 @@ export function keepMessage(it) {
   return true;
 }
 
+// ---------- 5. hotfixes & balance changes (fortnite.gg weapon changes) ----------
+const q = `['"]`;
+const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&apos;|&#39;|&#x27;/g, "'").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
+export function parseWeaponChanges(html) {
+  const out = [];
+  const sections = html.split(new RegExp(`<section class=${q}weapons-set${q}>`)).slice(1);
+  for (const sec of sections) {
+    const date = (sec.match(/<h2>([^<]+)<\/h2>/) || [])[1];
+    const label = strip((sec.match(/weapons-set-kind[^>]*>([^<]+)</) || [])[1] || "");
+    if (!date || !label) continue;
+    const tally = [...sec.matchAll(/<b>(\d+)<\/b>\s*([a-z]+)/g)].map((m) => `${m[1]} ${m[2]}`);
+    const count = +((sec.match(/<em>(\d+) weapons?<\/em>/) || [])[1] || 0);
+    const weapons = [];
+    for (const art of sec.split(new RegExp(`<article class=${q}weapons-change`)).slice(1)) {
+      const name = strip((art.match(/<b>([\s\S]*?)<\/b>/) || [])[1] || "");
+      const slug = (art.match(new RegExp(`data-slug=${q}([^'"]+)${q}`)) || [])[1] || "";
+      const changes = [];
+      for (const li of art.split("<li").slice(1)) {
+        const body = li.slice(li.indexOf(">") + 1).split("</li>")[0];
+        if (/weapons-more/.test(li.slice(0, li.indexOf(">")))) { changes.push({ dir: "", kind: "more", text: strip(body) }); continue; }
+        const dir = (body.match(/weapons-chg (up|down)/) || [])[1] || "";
+        const kind = (li.match(new RegExp(`data-kind=${q}(\\w+)${q}`)) || [])[1] || "";
+        changes.push({ dir, kind, text: strip(body) });
+      }
+      weapons.push({ name, slug, changes });
+    }
+    out.push({ date: new Date(date + " 12:00 UTC"), label, tally, count, weapons });
+  }
+  return out;
+}
+function summarize(w) {
+  const pool = w.changes.filter((c) => c.kind === "pool");
+  const stat = w.changes.filter((c) => c.kind === "stat");
+  const rate = w.changes.filter((c) => c.kind === "rate");
+  const br = (c) => /from Battle Royale(?!\s*·)|to Battle Royale(?!\s*·)|\bBattle Royale\s*$|Battle Royale,/.test(c.text);
+  if (pool.some((c) => c.dir === "down" && br(c)) && !pool.some((c) => c.dir === "up" && br(c))) return `${w.name} vaulted`;
+  if (pool.some((c) => c.dir === "up" && br(c))) return `${w.name} added`;
+  if (stat.length) {
+    const up = stat.filter((c) => c.dir === "up").length, down = stat.filter((c) => c.dir === "down").length;
+    return `${w.name} ${up >= 2 * down ? "buffed" : down >= 2 * up ? "nerfed" : "rebalanced"}`;
+  }
+  if (pool.length) {
+    const mode = (pool[0].text.match(/(?:to|from) (.+)$/) || [])[1] || "";
+    return `${w.name} ${pool[0].dir === "up" ? "added to" : "removed from"} ${mode.split(",")[0]}`;
+  }
+  if (rate.length) return `${w.name} spawn rates ${rate.every((c) => c.dir === "up") ? "up" : rate.every((c) => c.dir === "down") ? "down" : "changed"}`;
+  return `${w.name} changed`;
+}
+export function weaponChangeItems(sets) {
+  return sets.map((s) => {
+    // Most impactful first: vault/add, then balance, then spawn rates.
+    const rank = (w) => (w.changes.some((c) => c.kind === "pool") ? 0 : w.changes.some((c) => c.kind === "stat") ? 1 : 2);
+    const ws = [...s.weapons].sort((a, b) => rank(a) - rank(b));
+    const big = ws.length > 6;
+    const head = big ? `${s.tally.join(", ")} across ${s.count || ws.length} weapons`
+      : ws.slice(0, 3).map(summarize).join("; ") + (ws.length > 3 ? `; +${ws.length - 3} more` : "");
+    const lines = [];
+    for (const w of ws) {
+      for (const c of w.changes) {
+        if (lines.length >= 30) break;
+        lines.push(c.kind === "more" ? `${w.name}: ${c.text} changes` : `${w.name}: ${c.text}`);
+      }
+    }
+    const more = ws.reduce((n, w) => n + w.changes.length, 0) - lines.length;
+    const desc = (s.tally.length ? `${s.tally.join(", ")}. ` : "") + lines.join(" • ") + (more > 0 ? ` • …and ${more} more changes` : "");
+    return {
+      source: "Fortnite.GG weapon changes",
+      id: `wc-${s.date.toISOString().slice(0, 10)}-${s.label.replace(/\W+/g, "")}-${(ws[0]?.slug || ws[0]?.name || "").replace(/\W+/g, "").toLowerCase()}`,
+      link: "https://fortnite.gg/weapons/changes",
+      title: `${s.label} — ${head}`,
+      desc,
+      image: "", date: s.date, notice: true,
+    };
+  });
+}
+async function fromWeaponChanges() {
+  const sets = parseWeaponChanges(await get("https://fortnite.gg/weapons/changes"));
+  if (!sets.length) throw new Error("fortnite.gg weapon changes: nothing parsed (page layout changed?)");
+  return weaponChangeItems(sets);
+}
+
 // ---------- build ----------
 function rss(items) {
   const now = new Date().toUTCString();
@@ -182,6 +264,7 @@ async function main() {
   const gg = await tryIt("fortnite.gg", fromInGame, keepInGame);
   await tryIt("epic-content", fromEpicContent, keepMessage);
   if (!gg) await tryIt("fortnite-api", fromFnApi, keepMessage);
+  await tryIt("weapon-changes", fromWeaponChanges, () => true);
 
   // Merge into saved history.
   const seen = existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : {};
