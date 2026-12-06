@@ -12,7 +12,7 @@ import { writeFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 
 const SITE = "https://theprtzl.github.io/fortnite-updates-feed";
 const MAX_ITEMS = 30;
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36";
+const UA = "fortnite-updates-feed/1.0 (+https://github.com/ThePrtzl/fortnite-updates-feed)";
 
 // Anything that is about buying or wearing things, not playing.
 const COSMETIC = /\b(outfits?|skins?|emotes?|back ?blings?|backblings?|pickaxes?|harvesting tools?|gliders?|wraps?|bundles?|item shop|shop|v-?bucks|music pass|battle pass|crew|gift(?:ing)?|styles?|kicks|jam tracks?|loading screens?|sprays?|sale|discount|subscribe|subscription|quest pack|starter pack|recap|vote|cosmetics?|lego style|icon series|merch|twitch drops?|refer a friend|uefn|creators?|fab)\b/i;

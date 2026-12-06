@@ -27,14 +27,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Test site access
-        continue-on-error: true
-        run: |
-          for u in https://fortnite.gg/weapons/changes https://www.fortnite.com/news; do
-            echo "== $u"
-            curl -s -o /dev/null -w "curl-default %{http_code}\n" "$u"
-            curl -s -o /dev/null -w "bot-ua %{http_code}\n" -A "fortnite-updates-feed/1.0 (+https://github.com/ThePrtzl/fortnite-updates-feed)" "$u"
-          done
       - run: node build.mjs
       - name: Save history
         run: |
