@@ -608,5 +608,25 @@
   "source": "In-game news",
   "date": "2026-12-10T03:00:14.751Z",
   "firstSeen": "2026-12-10T03:00:14.751Z"
+ },
+ "motd-18dadd4eeb8064eceab148ec43e2424f": {
+  "id": "motd-18dadd4eeb8064eceab148ec43e2424f",
+  "title": "Post Malone Rolling In",
+  "desc": "The many eras of Post Malone hit the Island December 10.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/b9c680c671854df89509424ba6c1eb81.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-10T18:09:45.421Z",
+  "firstSeen": "2026-12-10T18:09:45.421Z"
+ },
+ "wc-2026-12-10-v4400hotfix-crownholderar": {
+  "id": "wc-2026-12-10-v4400hotfix-crownholderar",
+  "title": "v44.00 hotfix — 50 buffs, 57 nerfs across 8 weapons",
+  "desc": "50 buffs, 57 nerfs. Crown Holder AR: Damage Common 34 → 32 -6% • Crown Holder AR: Damage Rare 38 → 36 -5% • Crown Holder AR: Damage Legendary 42 → 40 -5% • Crown Holder AR: Damage Uncommon 36 → 34 -6% • Crown Holder AR: Damage Mythic 44 → 41 -7% • Crown Holder AR: Damage Epic 40 → 38 -5% • Crown Holder AR: Headshot multiplier Common Uncommon Rare Epic Legendary 1.85 → 1.75 -5% • Crown Holder AR: Headshot multiplier Infinite 2 → 1.85 -8% • Crown Holder AR: +21 more changes • Shield Breaker AR: Structure damage Common 9 → 10 +11% • Shield Breaker AR: Structure damage Rare 10 → 12 +20% • Shield Breaker AR: Structure damage Epic Legendary 11 → 13 +18% • Shield Breaker AR: Structure damage Uncommon 10 → 11 +10% • Shield Breaker AR: Structure damage Infinite 9 → 14 +56% • Stampede SMG: Damage Common 12 → 13 +8% • Stampede SMG: Damage Rare 13 → 14 +8% • Stampede SMG: Damage Epic 14 → 15 +7% • Stampede SMG: Structure damage Common 9 → 10 +11% • Stampede SMG: Structure damage Rare 10 → 11 +10% • Stampede SMG: Structure damage Epic Legendary Infinite 11 → 12 +9% • Stampede SMG: Damage at mid range Common 8.4 → 9.1 +8% • Stampede SMG: Damage at mid range Rare 9.1 → 9.8 +8% • Stampede SMG: +7 more changes • Lancehead Pistol: Damage Common 16 → 17 +6% • Lancehead Pistol: Damage Rare 18 → 19 +6% • Lancehead Pistol: Damage Legendary 20 → 21 +5% • Lancehead Pistol: Damage Uncommon 17 → 18 +6% • Lancehead Pistol: Damage Epic 19 → 20 +5% • Lancehead Pistol: Structure damage Common Uncommon 13 → 14 +8% • Lancehead Pistol: Structure damage Rare 14 → 15 +7% • …and 19 more changes",
+  "image": "",
+  "link": "https://fortnite.gg/weapons/changes",
+  "source": "Fortnite.GG weapon changes",
+  "date": "2026-12-10T12:00:00.000Z",
+  "firstSeen": "2026-12-10T18:09:45.421Z"
  }
 }
