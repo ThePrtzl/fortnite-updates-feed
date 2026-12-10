@@ -588,5 +588,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-07T12:00:00.000Z",
   "firstSeen": "2026-12-07T22:52:08.023Z"
+ },
+ "motd-710845a5be538b7e3d0b66f2e822cdc8": {
+  "id": "motd-710845a5be538b7e3d0b66f2e822cdc8",
+  "title": "Live - Post Malone Icon Cup",
+  "desc": "Compete in the Duos Reload or the Duos Zero Build Post Malone Icon Cup now! Top regional performers will receive the Post Malone Outfit. Find additional details in the Compete Tab.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/3e8bc58134b54fc199915268f23de50e.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-10T03:00:14.751Z",
+  "firstSeen": "2026-12-10T03:00:14.751Z"
+ },
+ "motd-66d0a39ca64d2fa7f65473a192a7c35f": {
+  "id": "motd-66d0a39ca64d2fa7f65473a192a7c35f",
+  "title": "Loot Fit for a Hero",
+  "desc": "Marvel weaponry has hit the Continent! Track down Thor’s Stormbreaker, Gambit’s Cards, and Cyclops’ Visor and use them to fight for Victory.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/af0a25a2bdac4f799d18a49ee6f71b21.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-10T03:00:14.751Z",
+  "firstSeen": "2026-12-10T03:00:14.751Z"
  }
 }
