@@ -628,5 +628,15 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-10T12:00:00.000Z",
   "firstSeen": "2026-12-10T18:09:45.421Z"
+ },
+ "motd-df248a2b12af627abb747c589fac8f42": {
+  "id": "motd-df248a2b12af627abb747c589fac8f42",
+  "title": "Infinite Hours This Saturday",
+  "desc": "Infinite Hours power up this Saturday, 2-4 PM ET and 9-11 PM ET! Hunt Infinites and track down unvaulted Sprite variants in Battle Royale and limited-time First Person Battle Royale. Drop in with the Infinite Stampede SMG and earn double progress on the Infinite Progression Track.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/6f62f5db618147b9821136c471971382.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-12T02:32:20.321Z",
+  "firstSeen": "2026-12-12T02:32:20.321Z"
  }
 }
