@@ -648,5 +648,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-12T12:00:00.000Z",
   "firstSeen": "2026-12-12T18:11:24.676Z"
+ },
+ "motd-77e2ae0a88ab0ba398fcc2c74d35a8bb": {
+  "id": "motd-77e2ae0a88ab0ba398fcc2c74d35a8bb",
+  "title": "Doomsday Arrives December 17",
+  "desc": "Marvel's heroes and villains clash in Reload on December 17! Join the mighty Avengers or side with the sinister Doctor Doom to earn unique faction loot.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/9c5c8e44f5474ed69cb49a3769ae1960.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-14T19:13:01.198Z",
+  "firstSeen": "2026-12-14T19:13:01.198Z"
+ },
+ "wc-2026-12-14-v4400hotfix-gambitsdeck": {
+  "id": "wc-2026-12-14-v4400hotfix-gambitsdeck",
+  "title": "v44.00 hotfix — Gambit's Deck removed from Battle Royale · Ranked; Cyclops' Visor spawn rates up",
+  "desc": "3 removed. Gambit's Deck: Removed Rare Epic Legendary from Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Chests Rare 3.6% → 7.3% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Rare Chests Rare 7.4% → 14.6% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Supply Drops Rare 7.4% → 14.6% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Rare Chests Legendary 1.3% → 2.5% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Supply Drops Legendary 1.3% → 2.5% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Chests Epic 0.61% → 1.2% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Rare Chests Epic 3.8% → 7.4% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked • Cyclops' Visor: Supply Drops Epic 3.8% → 7.4% Battle Royale · Ranked, Battle Royale · Zero Build · Ranked",
+  "image": "",
+  "link": "https://fortnite.gg/weapons/changes",
+  "source": "Fortnite.GG weapon changes",
+  "date": "2026-12-14T12:00:00.000Z",
+  "firstSeen": "2026-12-14T19:13:01.198Z"
  }
 }
