@@ -668,5 +668,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-14T12:00:00.000Z",
   "firstSeen": "2026-12-14T19:13:01.198Z"
+ },
+ "motd-e9ad3ddb29d1cf315d85e661c4867e73": {
+  "id": "motd-e9ad3ddb29d1cf315d85e661c4867e73",
+  "title": "The Mask is Off",
+  "desc": "A familiar face delivers an exclusive look at Marvel Studios’ Avengers: Doomsday – and Doom’s plans for Reload, coming December 17.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/0b4ccf3affed4f41a9568c927622d178.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-15T15:25:50.979Z",
+  "firstSeen": "2026-12-15T15:25:50.979Z"
+ },
+ "motd-1e86321a17d559d239ac14435f987bd1": {
+  "id": "motd-1e86321a17d559d239ac14435f987bd1",
+  "title": "Winterfest Begins December 17",
+  "desc": "Deck the halls with spirited Sprites! Winterfest kicks off December 17 with gifts to unwrap through January 8.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/58d0a773054145a4b841b50ef49a5e20.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-15T15:25:50.979Z",
+  "firstSeen": "2026-12-15T15:25:50.979Z"
  }
 }
