@@ -688,5 +688,35 @@
   "source": "In-game news",
   "date": "2026-12-15T15:25:50.979Z",
   "firstSeen": "2026-12-15T15:25:50.979Z"
+ },
+ "notice-New Quests to complete, new rewards to earn!|Downtime for v44.10 begins at 4 AM ET (9": {
+  "id": "notice-New Quests to complete, new rewards to earn!|Downtime for v44.10 begins at 4 AM ET (9",
+  "title": "New Quests to complete, new rewards to earn!",
+  "desc": "Downtime for v44.10 begins at 4 AM ET (9 AM UTC). Matchmaking will end shortly beforehand.",
+  "image": "",
+  "link": "https://status.epicgames.com",
+  "source": "Epic server notice",
+  "date": "2026-12-17T01:46:57.628Z",
+  "firstSeen": "2026-12-17T01:46:57.628Z"
+ },
+ "notice-Storm Doomstadt and take down Doctor Doom |Downtime for v44.10 begins at 4 AM ET (9": {
+  "id": "notice-Storm Doomstadt and take down Doctor Doom |Downtime for v44.10 begins at 4 AM ET (9",
+  "title": "Storm Doomstadt and take down Doctor Doom ",
+  "desc": "Downtime for v44.10 begins at 4 AM ET (9 AM UTC). Matchmaking will end shortly beforehand.",
+  "image": "",
+  "link": "https://status.epicgames.com",
+  "source": "Epic server notice",
+  "date": "2026-12-17T01:46:57.628Z",
+  "firstSeen": "2026-12-17T01:46:57.628Z"
+ },
+ "notice-The Cabin's warming up for the coziest time of the year!|Downtime for v44.10 begins at 4 AM ET (9": {
+  "id": "notice-The Cabin's warming up for the coziest time of the year!|Downtime for v44.10 begins at 4 AM ET (9",
+  "title": "The Cabin's warming up for the coziest time of the year!",
+  "desc": "Downtime for v44.10 begins at 4 AM ET (9 AM UTC). Matchmaking will end shortly beforehand.",
+  "image": "",
+  "link": "https://status.epicgames.com",
+  "source": "Epic server notice",
+  "date": "2026-12-17T01:46:57.628Z",
+  "firstSeen": "2026-12-17T01:46:57.628Z"
  }
 }
