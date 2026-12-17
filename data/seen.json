@@ -718,5 +718,25 @@
   "source": "Epic server notice",
   "date": "2026-12-17T01:46:57.628Z",
   "firstSeen": "2026-12-17T01:46:57.628Z"
+ },
+ "motd-228e780f54a4f24d95bf9dc8dae52ebe": {
+  "id": "motd-228e780f54a4f24d95bf9dc8dae52ebe",
+  "title": "Conquer Iconic Ground",
+  "desc": "Marvel’s heroes and Doctor Doom’s forces are battling for control of Reload! Discover and fight through a mix of classic and brand-new locations, including Castle Doom, the X-Mansion, and Bigtown City.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/9517cb2412de4d65b5639b09c1bcc473.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-17T17:55:20.240Z",
+  "firstSeen": "2026-12-17T17:55:20.240Z"
+ },
+ "wc-2026-12-17-v4410update-assaultrifle": {
+  "id": "wc-2026-12-17-v4410update-assaultrifle",
+  "title": "v44.10 update — 62 buffs, 70 nerfs, 53 added, 147 removed across 145 weapons",
+  "desc": "62 buffs, 70 nerfs, 53 added, 147 removed. Assault Rifle: Removed Common Uncommon Rare Epic Legendary from OG • Brutus' Minigun: Removed Mythic from Reload • Heavy Assault Rifle: Removed Common Uncommon Rare Legendary from OG • Infantry Rifle: Removed Uncommon Rare Epic Legendary from OG • Meowscle's Peow Peow Rifle: Removed Mythic from Reload, Blitz Royale • Midas' Drum Gun: Removed Mythic from Reload, Blitz Royale • Minigun: Removed Epic Legendary from OG • Morphite Assault Rifle: Removed Rare from Reload • Morphite Assault Rifle: Rare Chests Uncommon &lt;0.1% → 2.3–3.1% Reload • Morphite Assault Rifle: Supply Drops Uncommon 0.14–0.18% → 4.7–6.5% Reload • Morphite Hammer Assault Rifle: Added Rare to Reload • Morphite Heavy Assault Rifle: Removed Uncommon Rare from Reload • Morphite Spire Rifle: Added Uncommon to Reload • Morphite Tactical Shotgun: Added Uncommon to Reload • O.X.R. Rifle: Added Common Uncommon Rare Epic Legendary to Reload • Pulse Rifle: Added Rare Epic Legendary to Reload • Scoped Assault Rifle: Removed Uncommon Rare from OG • Shadow Midas' Drum Gun: Removed Mythic from Blitz Royale • Sideways Minigun: Removed Rare Epic Legendary from Reload · Nitemare Island • Sideways Minigun: Removed Mythic from Reload • Sideways Rifle: Removed Rare Epic Legendary from Reload · Nitemare Island • Sideways Rifle: Removed Mythic from Reload • Skye's Assault Rifle: Removed Mythic from Reload, Blitz Royale • Suppressed Assault Rifle: Removed Epic Legendary from OG • Tactical Assault Rifle: Removed Common Uncommon Rare Epic Legendary from Reload • Tactical Assault Rifle: Removed Rare Epic Legendary from Blitz Royale • Tactical Assault Rifle: Supply Drops Rare 4.4% → 2.9% Reload · Springfield • Tactical Assault Rifle: Rare Chests Legendary 4.2% → 2.9% Reload · Springfield • Tactical Assault Rifle: Supply Drops Epic 2.4% → 1.6% Reload · Springfield • Thermal Scoped Assault Rifle: Removed Epic Legendary from OG • …and 365 more changes",
+  "image": "",
+  "link": "https://fortnite.gg/weapons/changes",
+  "source": "Fortnite.GG weapon changes",
+  "date": "2026-12-17T12:00:00.000Z",
+  "firstSeen": "2026-12-17T17:55:20.240Z"
  }
 }
