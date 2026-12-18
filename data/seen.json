@@ -748,5 +748,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-17T12:00:00.000Z",
   "firstSeen": "2026-12-18T05:21:46.744Z"
+ },
+ "notice-Duos ZB Reload Cash Cup Finals in ME|We have added 2 extra matches for the Du": {
+  "id": "notice-Duos ZB Reload Cash Cup Finals in ME|We have added 2 extra matches for the Du",
+  "title": "Duos ZB Reload Cash Cup Finals in ME",
+  "desc": "We have added 2 extra matches for the Duos ZB Reload Cash Cup Finals in ME. Games 1 and 2 will be voided once the tournament ends.",
+  "image": "",
+  "link": "https://status.epicgames.com",
+  "source": "Epic server notice",
+  "date": "2026-12-18T19:45:49.279Z",
+  "firstSeen": "2026-12-18T19:45:49.279Z"
+ },
+ "motd-abfe72d151bc9518406802a036d026aa": {
+  "id": "motd-abfe72d151bc9518406802a036d026aa",
+  "title": "Double XP and Infinite Hours",
+  "desc": "Earn double XP in Battle Royale, Battle Royale First-Person, and Reload from 9 AM ET Saturday to 9 AM ET Sunday! Then drop into Infinite Hours in Battle Royale and Battle Royale First-Person, 2-4 PM ET and 9-11 PM ET, with three Shockwaves and boosted rates of Infinite Sprite variants in all chests.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/aa29d17bbf71489493145c09bb6375b1.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-18T19:45:49.279Z",
+  "firstSeen": "2026-12-18T19:45:49.279Z"
  }
 }
