@@ -788,5 +788,25 @@
   "source": "Fortnite.GG weapon changes",
   "date": "2026-12-19T12:00:00.000Z",
   "firstSeen": "2026-12-19T14:58:54.004Z"
+ },
+ "motd-cf4f291885e4d6f27c7cafdc74306e84": {
+  "id": "motd-cf4f291885e4d6f27c7cafdc74306e84",
+  "title": "Infinite Hours Are Here",
+  "desc": "Get ready for the Infinite Sprite hunt in Battle Royale and Battle Royale First-Person! Drop in with three Shockwaves and track down boosted rates of Infinite Sprite variants in all chests.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/7ed5342026614f539ed7fa242c2ba81e.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-19T19:06:47.816Z",
+  "firstSeen": "2026-12-19T19:06:47.816Z"
+ },
+ "motd-a01d6cca219957187e1cef5aad0fc6cf": {
+  "id": "motd-a01d6cca219957187e1cef5aad0fc6cf",
+  "title": "Stand with Doctor Doom or the Avengers",
+  "desc": "The showdown between the Avengers and Doctor Doom has begun in Reload! Pick a faction, claim faction loot, and explore the X-Mansion, Castle Doom, and Bigtown City.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/d46e313a40354bd58930c5d0ba4c9835.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-19T19:06:47.816Z",
+  "firstSeen": "2026-12-19T19:06:47.816Z"
  }
 }
