@@ -768,5 +768,15 @@
   "source": "In-game news",
   "date": "2026-12-18T19:45:49.279Z",
   "firstSeen": "2026-12-18T19:45:49.279Z"
+ },
+ "motd-511fa29686c5155c0325fa0f1e8ae9f4": {
+  "id": "motd-511fa29686c5155c0325fa0f1e8ae9f4",
+  "title": "Live - Chani Cup",
+  "desc": "Compete in the Duos Battle Royale or the Duos Zero Build Chani Cup now! Top regional performers will receive the Chani (Dune 3) Outfit. Find additional details in the Compete Tab.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/d53a4d6488ae486a8efde38b0c88e5be.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-19T00:29:33.745Z",
+  "firstSeen": "2026-12-19T00:29:33.745Z"
  }
 }
