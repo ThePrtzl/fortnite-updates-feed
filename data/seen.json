@@ -818,5 +818,15 @@
   "source": "In-game news",
   "date": "2026-12-19T23:52:11.079Z",
   "firstSeen": "2026-12-19T23:52:11.079Z"
+ },
+ "motd-63c061c506b1f1494b15a67ffe196ddb": {
+  "id": "motd-63c061c506b1f1494b15a67ffe196ddb",
+  "title": "Open Four Presents for Snaffle",
+  "desc": "'Tis the season for Snaffle! Open four presents in the Winterfest cabin to unlock the Snaffle Outfit.",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/421531cbdab34cafa4d4d7e6a7ee811a.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-21T15:17:57.671Z",
+  "firstSeen": "2026-12-21T15:17:57.671Z"
  }
 }
