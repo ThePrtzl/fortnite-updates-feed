@@ -828,5 +828,15 @@
   "source": "In-game news",
   "date": "2026-12-21T15:17:57.671Z",
   "firstSeen": "2026-12-21T15:17:57.671Z"
+ },
+ "motd-f9d40af8a1719cce0e66ef82e75f1c0b": {
+  "id": "motd-f9d40af8a1719cce0e66ef82e75f1c0b",
+  "title": "Drop Day This Thursday",
+  "desc": "Drop Day arrives this Thursday, December 24, at 9 AM ET with Frozen Sprite variants!",
+  "image": "https://cdn-live.prm.ol.epicgames.com/prod/ab297d189d514ca6aea77f064d4a5a32.jpeg?width=1920&height=1080&aspect=fill",
+  "link": "https://www.fortnite.com/news",
+  "source": "In-game news",
+  "date": "2026-12-22T19:19:19.119Z",
+  "firstSeen": "2026-12-22T19:19:19.119Z"
  }
 }
